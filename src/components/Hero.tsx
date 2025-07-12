@@ -1,5 +1,5 @@
 import React from "react";
-import ChatBot from "@/components/chatBot";
+import ChatBot from "@/components/Bot";
 
 const Hero = () => {
   return (
