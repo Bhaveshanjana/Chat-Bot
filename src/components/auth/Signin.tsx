@@ -2,7 +2,6 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
 import axios from "axios";
 
 const Signin = () => {
@@ -10,7 +9,6 @@ const Signin = () => {
   const [password, setPassword] = useState("");
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState("");
-  const router = useRouter();
 
   const loginUser = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -23,7 +21,7 @@ const Signin = () => {
       if (!data) {
         setError(data.error || "Signin failed");
       } else {
-        router.push("/");
+       window.location.href = "/";
       }
     } catch {
       setError("Network error");

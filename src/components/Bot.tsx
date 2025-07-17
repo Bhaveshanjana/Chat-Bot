@@ -8,7 +8,7 @@ import Chat from "./Chat";
 import DeleteForeverIcon from "@mui/icons-material/DeleteForever";
 
 const chatBot = () => {
-  const [ischatOpen, setIsChatOpen] = useState(true);
+  const [ischatOpen, setIsChatOpen] = useState(false);
   const [ischatbotVisible, setIsChatbotVisible] = useState(true);
   const [tipsOpen, setTipsOpen] = useState(false);
 
